@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Agro<span>Sustentável</span></h1>
+            </div>
+            <nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#dicas">Dicas Práticas</a></li>
+                    <li><a href="#calculadora">Simulador</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h2>Cultivando o Presente, Preservando o Amanhã</h2>
+                <p>Descubra práticas de agricultura consciente que protegem o ecossistema e aumentam a produtividade no campo.</p>
+                <a href="#dicas" class="btn-primary">Ver Dicas</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="container">
+            <div class="sobre-conteudo">
+                <h2>O que é Agricultura Consciente?</h2>
+                <p>É o conjunto de práticas agrícolas que otimiza o uso dos recursos naturais, reduz o impacto ambiental e garante a viabilidade econômica da produção. Trata-se de produzir alimentos sem esgotar o solo e a água para as próximas gerações.</p>
+            </div>
+        </section>
+
+        <section id="dicas" class="bg-light">
+            <div class="container">
+                <h2 class="section-title">Dicas de Preservação Ambiental</h2>
+                
+                <div class="grid-dicas">
+                    <article class="card">
+                        <div class="card-icon">💧</div>
+                        <h3>Manejo de Água</h3>
+                        <p>O uso de irrigação por gotejamento reduz o desperdício em até 60%, aplicando a água diretamente na raiz da planta.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">🌱</div>
+                        <h3>Rotação de Culturas</h3>
+                        <p>Alternar espécies de plantas na mesma área melhora a nutrição do solo e quebra o ciclo de pragas naturalmente.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">🐝</div>
+                        <h3>Preservação de Polinizadores</h3>
+                        <p>Manter faixas de vegetação nativa perto da lavoura protege abelhas e insetos essenciais para a produção de frutos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculadora" class="container">
+            <div class="calculadora-box">
+                <h2>Simulador de Economia de Água</h2>
+                <p>Descubra quantos litros de água você pode poupar por dia adotando a irrigação por gotejamento em sua área plantada.</p>
+                
+                <div class="form-group">
+                    <label for="area">Tamanho da área cultivada (em metros quadrados):</label>
+                    <input type="number" id="area" placeholder="Ex: 50" min="1">
+                    <button id="btnCalcular" class="btn-secondary">Simular Economia</button>
+                </div>
+                
+                <div id="resultadoSimulacao" class="resultado hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Agro Sustentável</h3>
+                <p>Projeto focado em tecnologia e conscientização ambiental para o Concurso Agrinho 2026.</p>
+            </div>
+            <div class="footer-form">
+                <h3>Fique por dentro das novidades</h3>
+                <form id="formNewsletter">
+                    <input type="email" id="emailInput" placeholder="Seu melhor e-mail" required>
+                    <button type="submit" class="btn-submit">Assinar Newsletter</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Agro Sustentável. Desenvolvido para o Agrinho 2026.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
